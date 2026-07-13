@@ -1,0 +1,73 @@
+{
+  "name": "table-diff",
+  "version": "0.1.0",
+  "description": "Diff two tables (CSV, TSV, JSON, JSONL) by key from the command line — added, removed, and field-level changes. Colored terminal output, Markdown for PR comments, or JSON. Powered by rowset-diff.",
+  "type": "module",
+  "bin": {
+    "table-diff": "dist/cli.js"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "diff",
+    "csv",
+    "tsv",
+    "json",
+    "jsonl",
+    "table",
+    "tabular",
+    "cli",
+    "compare",
+    "comparison",
+    "dataset",
+    "rows",
+    "primary-key",
+    "keyed",
+    "reconcile",
+    "reconciliation",
+    "markdown",
+    "ci",
+    "data"
+  ],
+  "license": "MIT",
+  "author": "Hojoong Kim",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hojoongdev/table-diff.git"
+  },
+  "homepage": "https://github.com/hojoongdev/table-diff#readme",
+  "bugs": {
+    "url": "https://github.com/hojoongdev/table-diff/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "rowset-diff": "^0.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsup": "^8.0.2",
+    "typescript": "^5.4.5",
+    "vitest": "^2.1.0"
+  }
+}

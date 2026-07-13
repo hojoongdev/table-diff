@@ -1,0 +1,5 @@
+order_id,customer,total,status,updated_at
+A-1001,Alice,1240.00,paid,2026-07-01T10:00:00Z
+A-1002,Bob,899.50,paid,2026-07-01T10:05:00Z
+A-1003,Chris,50.00,refunded,2026-07-02T08:00:00Z
+A-1004,Dana,320.75,paid,2026-07-02T09:30:00Z
